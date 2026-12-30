@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_xorshift_vip_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="axi_vip_pkg" />
+            <top_module name="glbl" />
+            <top_module name="std" />
+            <top_module name="tb_xorshift_vip" />
+            <top_module name="xil_common_vip_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="2350000fs" />
+      <ZoomEndTime time="3665000fs" />
+      <Cursor1Time time="3580000fs" />
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="175" />
+      <ValueColumnWidth column_width="135" />
+   </column_width_setting>
+   <WVObjectSize size="7" />
+   <wvobject fp_name="/tb_xorshift_vip/aclk" type="logic">
+      <obj_property name="ElementShortName">aclk</obj_property>
+      <obj_property name="ObjectShortName">aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_vip/aresetn" type="logic">
+      <obj_property name="ElementShortName">aresetn</obj_property>
+      <obj_property name="ObjectShortName">aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_vip/phase" type="array">
+      <obj_property name="ElementShortName">phase[3:0]</obj_property>
+      <obj_property name="ObjectShortName">phase[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_vip/sample_count" type="array">
+      <obj_property name="ElementShortName">sample_count[4:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_count[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_vip/actual_word" type="array">
+      <obj_property name="ElementShortName">actual_word[31:0]</obj_property>
+      <obj_property name="ObjectShortName">actual_word[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_vip/expected_word" type="array">
+      <obj_property name="ElementShortName">expected_word[31:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_word[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_vip/passed" type="logic">
+      <obj_property name="ElementShortName">passed</obj_property>
+      <obj_property name="ObjectShortName">passed</obj_property>
+   </wvobject>
+</wave_config>

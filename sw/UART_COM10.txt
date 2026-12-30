@@ -1,0 +1,18 @@
+Connected to COM10 at 115200
+Run 1  sample 1  got DCA345EA  expected DCA345EA  OK
+Run 1  sample 2  got 1B5116E6  expected 1B5116E6  OK
+Run 1  sample 3  got 951049AA  expected 951049AA  OK
+Run 1  sample 4  got D88D00B0  expected D88D00B0  OK
+Run 1  sample 5  got 1EC7825E  expected 1EC7825E  OK
+Run 1  sample 6  got 8DB24146  expected 8DB24146  OK
+Run 1  sample 7  got 9AF81443  expected 9AF81443  OK
+Run 1  sample 8  got 2AC00F2C  expected 2AC00F2C  OK
+Run 2  sample 1  got DCA345EA  expected DCA345EA  OK
+Run 2  sample 2  got 1B5116E6  expected 1B5116E6  OK
+Run 2  sample 3  got 951049AA  expected 951049AA  OK
+Run 2  sample 4  got D88D00B0  expected D88D00B0  OK
+Run 2  sample 5  got 1EC7825E  expected 1EC7825E  OK
+Run 2  sample 6  got 8DB24146  expected 8DB24146  OK
+Run 2  sample 7  got 9AF81443  expected 9AF81443  OK
+Run 2  sample 8  got 2AC00F2C  expected 2AC00F2C  OK
+Xorshift128 PASS, errors = 0

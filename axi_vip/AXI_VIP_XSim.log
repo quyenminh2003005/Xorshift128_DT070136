@@ -1,0 +1,29 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+XilinxAXIVIP: Found at Path: tb_xorshift_vip.DUT.design_1_i.axi_vip_0.inst
+WARNING: 205 ns tb_xorshift_vip.DUT.design_1_i.axi_vip_0.inst.IF.AWREADY_one_cycle_chk : XILINX_AWREADY_RESET: AWREADY must be low for the first clock edge that ARESETn goes high--PG101 XILINX_AWREADY_RESET. To downgrade, use <hierarchy_path to VIP>.IF.clr_xilinx_slave_ready_check().
+WARNING: 205 ns tb_xorshift_vip.DUT.design_1_i.axi_vip_0.inst.IF.WREADY_one_cycle_chk : XILINX_WREADY_RESET: WREADY must be low for the first clock edge that ARESETn goes high--PG101 XILINX_WREADY_RESET. To downgrade, use <hierarchy_path to VIP>.IF.clr_xilinx_slave_ready_check().
+WARNING: 205 ns tb_xorshift_vip.DUT.design_1_i.axi_vip_0.inst.IF.ARREADY_one_cycle_chk : XILINX_ARREADY_RESET: ARREADY must be low for the first clock edge that ARESETn goes high--PG101 XILINX_ARREADY_RESET. To downgrade, use <hierarchy_path to VIP>.IF.clr_xilinx_slave_ready_check().
+PASS reset: RUN=0, VALID=0, DATA=05491333
+PASS STEP trial=1 sample=1 data=dca345ea
+PASS STEP trial=1 sample=2 data=1b5116e6
+PASS STEP trial=1 sample=3 data=951049aa
+PASS STEP trial=1 sample=4 data=d88d00b0
+PASS STEP trial=1 sample=5 data=1ec7825e
+PASS STEP trial=1 sample=6 data=8db24146
+PASS STEP trial=1 sample=7 data=9af81443
+PASS STEP trial=1 sample=8 data=2ac00f2c
+PASS STEP trial=2 sample=1 data=dca345ea
+PASS STEP trial=2 sample=2 data=1b5116e6
+PASS STEP trial=2 sample=3 data=951049aa
+PASS STEP trial=2 sample=4 data=d88d00b0
+PASS STEP trial=2 sample=5 data=1ec7825e
+PASS STEP trial=2 sample=6 data=8db24146
+PASS STEP trial=2 sample=7 data=9af81443
+PASS STEP trial=2 sample=8 data=2ac00f2c
+PASS RUN: VALID=1, DATA=7eec4c34 -> 5c43f972
+PASS HOLD: VALID=0, DATA=94c731b9 held
+PASS SLVERR: unmapped read and write to DATA
+AXI VIP PASS: reset, RESTART, 16/16 STEP samples, RUN, HOLD and SLVERR
+Executing Axi4 End Of Simulation checks
+$finish called at time : 3665 ns : File "/wrk/2019.2/continuous/2019_11_06_2708876/packages/customer/vivado/data/xilinx_vip/hdl/axi_vip_axi4pc.sv" Line 3126

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_xorshift_axi_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_xorshift_axi" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="3690000fs" />
+      <ZoomEndTime time="3795000fs" />
+      <Cursor1Time time="3725000fs" />
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="175" />
+      <ValueColumnWidth column_width="140" />
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject fp_name="/tb_xorshift_axi/aclk" type="logic">
+      <obj_property name="ElementShortName">aclk</obj_property>
+      <obj_property name="ObjectShortName">aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/dut/run" type="logic">
+      <obj_property name="ElementShortName">run</obj_property>
+      <obj_property name="ObjectShortName">run</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/dut/core_en" type="logic">
+      <obj_property name="ElementShortName">core_en</obj_property>
+      <obj_property name="ObjectShortName">core_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/dut/sample_valid" type="logic">
+      <obj_property name="ElementShortName">sample_valid</obj_property>
+      <obj_property name="ObjectShortName">sample_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/dut/random_word" type="array">
+      <obj_property name="ElementShortName">random_word[31:0]</obj_property>
+      <obj_property name="ObjectShortName">random_word[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/dut/restart" type="logic">
+      <obj_property name="ElementShortName">restart</obj_property>
+      <obj_property name="ObjectShortName">restart</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/dut/step" type="logic">
+      <obj_property name="ElementShortName">step</obj_property>
+      <obj_property name="ObjectShortName">step</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/s_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/s_axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_xorshift_axi/finished" type="other">
+      <obj_property name="ElementShortName">finished</obj_property>
+      <obj_property name="ObjectShortName">finished</obj_property>
+   </wvobject>
+</wave_config>
